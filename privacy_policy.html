@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapNote AI – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                   'Helvetica Neue', Arial, sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+      color: #1a1a1a;
+      line-height: 1.75;
+      background: #fff;
+    }
+    h1 { font-size: 30px; font-weight: 700; margin-bottom: 4px; letter-spacing: -0.5px; }
+    h2 {
+      font-size: 17px; font-weight: 700;
+      margin-top: 44px; margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #f0f0f0;
+      color: #111;
+    }
+    h3 { font-size: 15px; font-weight: 600; margin-top: 24px; margin-bottom: 6px; color: #222; }
+    p, li { font-size: 15px; color: #333; margin-top: 0; }
+    ul { padding-left: 22px; margin-top: 8px; }
+    li { margin-bottom: 6px; }
+    .meta { color: #888; font-size: 13px; margin-bottom: 36px; }
+    .highlight {
+      background: #f5f3ff;
+      border-left: 4px solid #6C63FF;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 20px 0;
+      font-size: 14px;
+      color: #333;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th {
+      background: #f7f7f7;
+      text-align: left;
+      padding: 10px 14px;
+      border: 1px solid #e8e8e8;
+      font-weight: 600;
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid #e8e8e8;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #fafafa; }
+    a { color: #6C63FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 12px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: May 13, 2026 &nbsp;·&nbsp; Effective: May 13, 2026</p>
+
+<div class="highlight">
+  <strong>Short version:</strong> SnapNote AI does not require an account. Your notes stay on
+  your device and are never uploaded to our servers. The only data that leaves your device is
+  the image or text you choose to process — which is sent directly to Google's Gemini API for
+  AI analysis and then discarded. We do not sell your data.
+</div>
+
+<p>
+  Phoenix Apps ("we", "us", or "our") built SnapNote AI (the "App") as a tool to help you
+  turn screenshots and images into structured notes using AI. This Privacy Policy explains,
+  in plain language, exactly what data the App collects, why, and how — so you can make
+  an informed decision about using it.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>1. Who We Are</h2>
+
+<p>
+  <strong>Developer:</strong> Phoenix Apps (individual developer)<br>
+  <strong>Contact email:</strong>
+  <a href="mailto:phoenixsapps@gmail.com">phoenixsapps@gmail.com</a>
+</p>
+<p>We will respond to all privacy-related requests within <strong>30 days</strong>.</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>2. Data We Collect — Complete Table</h2>
+
+<p>The table below lists every piece of data the App handles. Nothing is collected outside this list.</p>
+
+<table>
+  <tr>
+    <th>Data</th>
+    <th>Where it goes</th>
+    <th>Stored on our servers?</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td><strong>Images / screenshots</strong> you select or capture</td>
+    <td>Sent to Google Gemini API over HTTPS for AI text extraction and note generation. Not stored by us.</td>
+    <td>❌ No</td>
+    <td>Core feature — AI note generation</td>
+  </tr>
+  <tr>
+    <td><strong>Extracted text</strong> from your images</td>
+    <td>Sent to Google Gemini API over HTTPS. Not stored by us.</td>
+    <td>❌ No</td>
+    <td>Core feature — AI note generation</td>
+  </tr>
+  <tr>
+    <td><strong>Notes you save</strong> (summaries, bullet points, action items, study notes)</td>
+    <td>Stored only on your device using Hive local database. Never transmitted.</td>
+    <td>❌ No</td>
+    <td>Letting you read and manage your notes</td>
+  </tr>
+  <tr>
+    <td><strong>Premium status</strong></td>
+    <td>Stored in AES-256 encrypted storage on your device only.</td>
+    <td>❌ No</td>
+    <td>Unlocking premium features</td>
+  </tr>
+  <tr>
+    <td><strong>Daily usage count</strong></td>
+    <td>Stored in AES-256 encrypted storage on your device only. Resets every day.</td>
+    <td>❌ No</td>
+    <td>Enforcing the 5 summaries/day free limit</td>
+  </tr>
+  <tr>
+    <td><strong>App preferences</strong> (dark mode, onboarding completed)</td>
+    <td>Stored on your device only via Hive local database.</td>
+    <td>❌ No</td>
+    <td>Remembering your settings</td>
+  </tr>
+  <tr>
+    <td><strong>Anonymous install ID</strong></td>
+    <td>A random hash generated on first launch, stored only on your device in encrypted storage.</td>
+    <td>❌ No</td>
+    <td>Rate-limiting abuse prevention (never linked to identity)</td>
+  </tr>
+  <tr>
+    <td><strong>Advertising ID</strong> (Google Advertising ID / Apple IDFA)</td>
+    <td>Collected by Google AdMob on the free tier. Governed by Google's privacy policy.</td>
+    <td>Managed by Google</td>
+    <td>Serving and measuring ads (free tier only)</td>
+  </tr>
+  <tr>
+    <td><strong>Anonymised usage analytics</strong> (screen views, feature usage, app crashes)</td>
+    <td>Collected by Firebase Analytics. Contains no personally identifiable information. No stack traces with user content.</td>
+    <td>Managed by Google</td>
+    <td>Understanding how the App is used, fixing bugs</td>
+  </tr>
+  <tr>
+    <td><strong>In-app purchase receipts</strong></td>
+    <td>Processed by Google Play or Apple App Store. We do not receive raw payment data.</td>
+    <td>Managed by Google / Apple</td>
+    <td>Verifying premium subscriptions</td>
+  </tr>
+</table>
+
+<div class="highlight">
+  <strong>We do not collect:</strong> your name, email address, phone number, location, contacts,
+  microphone recordings, or any other personal information not listed in the table above.
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>3. How We Use Your Information</h2>
+
+<ul>
+  <li><strong>To provide the App's features</strong> — processing images through Gemini AI to generate notes.</li>
+  <li><strong>To enforce usage limits</strong> — tracking daily summary count on-device to apply the free tier limit.</li>
+  <li><strong>To display advertisements</strong> — AdMob shows ads on the free tier. This involves AdMob collecting the Advertising ID. Premium users do not see ads.</li>
+  <li><strong>To improve the App</strong> — Firebase Analytics provides anonymised usage patterns that help us understand which features are used and where the App crashes.</li>
+  <li><strong>We do NOT sell, rent, or trade any data to any third party for their own marketing purposes.</strong></li>
+</ul>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>4. Permissions We Request and Why</h2>
+
+<table>
+  <tr>
+    <th>Permission</th>
+    <th>Platform</th>
+    <th>Why it is needed</th>
+    <th>Used without your action?</th>
+  </tr>
+  <tr>
+    <td>Camera</td>
+    <td>Android &amp; iOS</td>
+    <td>To let you capture a new image directly in the App for AI processing.</td>
+    <td>❌ Only when you tap "Take Photo"</td>
+  </tr>
+  <tr>
+    <td>Read photos / media</td>
+    <td>Android &amp; iOS</td>
+    <td>To let you choose an existing screenshot or image from your gallery.</td>
+    <td>❌ Only when you tap "Choose from Gallery"</td>
+  </tr>
+  <tr>
+    <td>Internet</td>
+    <td>Android</td>
+    <td>To send your image/text to Google Gemini API and to load ads.</td>
+    <td>✅ When you initiate AI processing or load a screen with ads</td>
+  </tr>
+  <tr>
+    <td>App Tracking Transparency</td>
+    <td>iOS 14+ only</td>
+    <td>AdMob may request permission to use the Advertising ID (IDFA) for personalised ads. You can deny this — ads will still show but will not be personalised.</td>
+    <td>❌ Only shown once at first launch. You choose.</td>
+  </tr>
+  <tr>
+    <td>Face ID / Biometrics</td>
+    <td>iOS only</td>
+    <td>iOS may prompt Face ID when the App accesses Keychain (secure encrypted storage). This protects your premium status and usage data stored on-device.</td>
+    <td>❌ Only triggered when reading/writing encrypted on-device data</td>
+  </tr>
+</table>
+
+<p>The App never writes images to your photo library and does not request write permissions.</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>5. Third-Party Services</h2>
+
+<p>
+  The App uses the following third-party services. Each service operates under its own privacy policy.
+  We encourage you to review them.
+</p>
+
+<h3>5a. Google Gemini API</h3>
+<p>
+  Your image or extracted text is transmitted securely (HTTPS/TLS) to Google's Gemini API solely
+  to generate notes. Google processes this data according to its API terms. We do not retain the
+  image or text after the API response is received, and we do not instruct Google to retain it.
+  Images are not used to train Google's AI models under the Gemini API terms of service
+  (consumer API terms differ — the developer API we use provides data protection).
+</p>
+<ul>
+  <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a></li>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+</ul>
+
+<h3>5b. Google Firebase Analytics</h3>
+<p>
+  We use Firebase Analytics to collect anonymised, aggregated data about how users interact
+  with the App (screen views, button taps, feature usage). Firebase Analytics does not collect
+  names, email addresses, or any content from your notes or images. Crash reports contain only
+  technical error data with no user content.
+</p>
+<ul>
+  <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a></li>
+</ul>
+
+<h3>5c. Google AdMob</h3>
+<p>
+  AdMob displays banner and rewarded ads on the free tier. AdMob may collect the Advertising ID
+  (Google Advertising ID on Android; IDFA on iOS) and usage signals to personalise ads and
+  measure ad performance. This is governed by Google's privacy policy. Premium subscribers do not
+  see ads and AdMob does not serve ads to their sessions.
+</p>
+<p>To opt out of personalised ads:</p>
+<ul>
+  <li><strong>Android:</strong> Settings → Google → Ads → Delete advertising ID</li>
+  <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking → toggle off SnapNote AI</li>
+</ul>
+<ul>
+  <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob Privacy FAQ</a></li>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+</ul>
+
+<h3>5d. Google Play / Apple App Store</h3>
+<p>
+  In-app purchases and subscription management are handled entirely by Google Play (Android) or
+  the Apple App Store (iOS). We do not receive your payment card details. We receive only a
+  confirmation token that a purchase was completed. Subscription billing, receipts, and refund
+  processing are governed by the platform's own policies.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>6. Data Storage and Security</h2>
+
+<ul>
+  <li>All notes, preferences, and usage data are stored <strong>locally on your device only</strong>. We do not operate any server-side database.</li>
+  <li>Sensitive data (premium status, daily usage count) is protected with <strong>AES-256 encryption</strong> using Android EncryptedSharedPreferences / iOS Keychain.</li>
+  <li>All data transmitted to Google's APIs is encrypted in transit using <strong>HTTPS/TLS</strong>. The App rejects cleartext HTTP connections at the network layer.</li>
+  <li>The App rejects user-installed SSL certificates in production builds, preventing man-in-the-middle interception by proxy tools.</li>
+  <li>Backups are disabled (<code>android:allowBackup="false"</code>) — your notes cannot be synced to Google's cloud backup without your explicit action.</li>
+</ul>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>7. Data Retention</h2>
+
+<ul>
+  <li><strong>Notes:</strong> Retained on your device until you delete them individually or use "Clear All Data" in Settings. We have no copy.</li>
+  <li><strong>Images:</strong> Not retained by us. Sent to Gemini API and immediately discarded after the API response.</li>
+  <li><strong>Daily usage counter:</strong> Automatically reset every day. Stored only on-device.</li>
+  <li><strong>Advertising ID:</strong> Managed by Google according to their retention policies.</li>
+  <li><strong>Firebase Analytics:</strong> Anonymised event data is retained per Google's standard Analytics retention period (by default 2 months for event-level data, aggregated reports retained longer).</li>
+</ul>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>8. Your Rights and Choices</h2>
+
+<h3>Delete your notes</h3>
+<p>Open the App → Settings → Clear All Data. This deletes all locally stored notes immediately. Since we have no server copy, deletion is instant and permanent.</p>
+
+<h3>Opt out of personalised ads</h3>
+<p>
+  Android: Settings → Google → Ads → Delete advertising ID.<br>
+  iOS: Settings → Privacy &amp; Security → Tracking, then toggle off SnapNote AI.
+</p>
+
+<h3>Access / portability</h3>
+<p>Your notes are stored locally and fully accessible through the App at all times. There is no server-side copy to request.</p>
+
+<h3>GDPR rights (EU users)</h3>
+<p>
+  If you are located in the European Economic Area, you have rights including: access to your data,
+  rectification, erasure, and objection to processing. Because all your personal content
+  (notes, images) is stored only on your device and never on our servers, most requests can
+  be fulfilled by deleting data within the App itself. For any data held by third-party services
+  (Firebase, AdMob), contact Google directly. For other questions, email us at
+  <a href="mailto:phoenixsapps@gmail.com">phoenixsapps@gmail.com</a> and we will respond within 30 days.
+</p>
+
+<h3>CCPA rights (California users)</h3>
+<p>
+  We do not sell your personal information. You have the right to know what data we collect (see
+  Section 2 above) and the right to request deletion (see Section 8 above). Contact us at
+  <a href="mailto:phoenixsapps@gmail.com">phoenixsapps@gmail.com</a> to exercise these rights.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>9. Children's Privacy</h2>
+
+<p>
+  SnapNote AI is not directed at children under the age of 13. We do not knowingly collect
+  personal information from anyone under 13. AdMob is configured with
+  <code>tagForChildDirectedTreatment: false</code> and <code>tagForUnderAgeOfConsent: false</code>,
+  meaning it does not serve child-directed ads. If you believe a child under 13 has used
+  the App, please contact us at <a href="mailto:phoenixsapps@gmail.com">phoenixsapps@gmail.com</a>
+  and we will take appropriate action.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>10. International Data Transfers</h2>
+
+<p>
+  The App is developed in India. When you use the App, data you submit for AI processing is sent
+  to Google's infrastructure, which may be located in the United States or other countries.
+  Google operates under standard contractual clauses and other transfer mechanisms that
+  provide appropriate protection for data transferred outside your country of residence.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>11. Changes to This Policy</h2>
+
+<p>
+  We may update this Privacy Policy from time to time. We will notify you of significant changes
+  by updating the "Last updated" date at the top of this page. We encourage you to check this
+  page periodically. Continued use of the App after a change constitutes acceptance of
+  the revised policy.
+</p>
+
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<h2>12. Contact Us</h2>
+
+<p>
+  For any questions, concerns, or requests related to this Privacy Policy or your data:
+</p>
+<p>
+  <strong>Email:</strong>
+  <a href="mailto:phoenixsapps@gmail.com">phoenixsapps@gmail.com</a><br>
+  We aim to respond to all privacy requests within <strong>30 days</strong>.
+</p>
+
+
+<div class="footer">
+  <p>© 2026 Phoenix Apps. All rights reserved. &nbsp;·&nbsp; SnapNote AI</p>
+</div>
+
+</body>
+</html>
